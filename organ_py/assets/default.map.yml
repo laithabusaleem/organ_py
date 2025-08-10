@@ -1,0 +1,16 @@
+instrument: "organ"
+octave: 4
+sustain: false
+layout:
+  KeyA: C
+  KeyW: C#
+  KeyS: D
+  KeyE: D#
+  KeyD: E
+  KeyF: F
+  KeyT: F#
+  KeyG: G
+  KeyY: G#
+  KeyH: A
+  KeyU: A#
+  KeyJ: B

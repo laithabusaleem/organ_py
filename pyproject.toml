@@ -1,0 +1,10 @@
+[project]
+name = "organ-py"
+version = "0.1.0"
+description = "QWERTY keyboard to synth (Python)"
+authors = [{name = "Laith Proj"}]
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+organ-py = "organ_py.app:main"
